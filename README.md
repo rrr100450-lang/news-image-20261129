@@ -1,5 +1,9 @@
 # Sum up 29 November 2026 world news in one image
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/rrr100450-lang/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/rrr100450-lang/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 Entry prepared for make.fun bounty `news-image-20261129`
 ("Sum up 29 November's world news in one image").
 $100 reward, 50 places paid, same split as the 27 Nov round:
