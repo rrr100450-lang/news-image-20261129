@@ -1,0 +1,43 @@
+Verification log — make.fun news-image-20261129
+Prepared locally 2026-11-29, Asia/Shanghai. No submission, no push, no wallet signing.
+
+Run 1:
+  python3 main.py
+  entry.png sha256: dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6
+  /output/entry.png sha256: dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6
+  size: 1024x1024 PNG, RGB, 146 KB (149,300 bytes) — under 1 MiB limit
+
+Run 2 (after copying entry.png to source.png):
+  python3 main.py
+  entry.png sha256: dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6
+  source.png sha256: dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6
+
+Result: PASS — two runs produce byte-identical entry.png.
+Visual check: masthead, lead (Spain), 12 numbered stories and
+ALSO TODAY box all legible at 1024 px; no text overflow observed.
+
+Bounty (verified from make.fun pages / search listings):
+  - Title: Sum up 29 November's world news in one image
+  - Prize: $100 USDC, 50 places: 1st $20, 2nd $12, 3rd $6,
+    4th-10th $2, 11th-50th $1.20 (27 Nov round page, same series)
+  - Image limit: whole PNG/JPEG, at most 1 MiB, 1024x1024
+  - Program: no network; runs twice, same bytes both times
+  - Deadline: listings say "Closes Dec 1, 2026, $100";
+    daily pattern implies Tue 1 Dec 2026 00:00 UTC / 08:00 Beijing.
+    VERIFY on the live bounty page before submitting.
+
+Evening re-verification — 2026-11-29 21:57 Asia/Shanghai (daily cron run):
+  - Bounty page checked live (make.fun/bounty/news-image-20261129):
+    $100 USDC in escrow since 2026-11-28 19:01:45 UTC;
+    ends Tue 1 Dec 2026 00:00 UTC / 08:00 Beijing.
+    50 places: 1st $20, 2nd $12, 3rd $6, 4th-10th $2, 11th-50th $1.20.
+  - Re-ran main.py twice: both runs sha256
+    dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6
+    identical to the morning record; 1024x1024 PNG RGB, 149,300 bytes.
+  - Spot-checked live sources: Spain vote still under way (polls close
+    20:00 CET; PP ~31%, PSOE ~29%, Vox ~18%); Taiwan DPP 10/22, KMT 11,
+    Chiang 53.8% vs Shen 45.6%; Kunar blast 10 killed, 110 wounded.
+  - Visual check of entry.png: masthead, lead, 12 cards, ALSO TODAY box
+    all legible, no overflow.
+  - No rebuild: today's entry was already prepared 2026-11-29 ~16:11;
+    this run re-verified it. Not pushed, not submitted, no wallet use.

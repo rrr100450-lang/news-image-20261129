@@ -1,0 +1,7 @@
+wallet/
+output/
+__pycache__/
+*.pyc
+*.key
+*.json
+!README.md
