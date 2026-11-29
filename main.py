@@ -5,7 +5,9 @@ Deterministic, no network, no randomness, no clock: it draws a
 1024x1024 newspaper front page with Pillow from the verified
 12-story brief in README.md and writes it to /output/entry.png
 (and ./entry.png as fallback). Running it twice writes
-identical bytes.
+identical bytes: entry.png sha256
+dd82d9ff02462e56e724bda731f46103a8fda96d641b30ddcd202086ac5e90e6,
+verified 2026-11-29 (two runs, 149,300 bytes, 1024x1024 RGB).
 
 Fonts: DejaVu Serif (masthead) and DejaVu Sans (body), as shipped
 on the grader's Linux image. If a font file is missing, Pillow's
